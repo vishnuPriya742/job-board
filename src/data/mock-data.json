@@ -1,0 +1,34 @@
+{
+  "jobs": [
+    { "id": 1, "title": "Frontend Developer", "companyId": 1, "location": "New York, NY", "jobType": "Remote", "salary": 120000, "experienceLevel": "Junior", "skills": ["React", "JavaScript"], "postedDate": "2023-10-01T10:00:00Z" },
+    { "id": 2, "title": "Backend Developer", "companyId": 2, "location": "San Francisco, CA", "jobType": "Onsite", "salary": 140000, "experienceLevel": "Senior", "skills": ["Node.js", "MongoDB"], "postedDate": "2023-10-02T10:00:00Z" },
+    { "id": 3, "title": "Full Stack Developer", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 150000, "experienceLevel": "Senior", "skills": ["React", "Node.js", "TypeScript"], "postedDate": "2023-10-03T10:00:00Z" },
+    { "id": 4, "title": "UI Engineer", "companyId": 3, "location": "Austin, TX", "jobType": "Hybrid", "salary": 100000, "experienceLevel": "Junior", "skills": ["HTML", "CSS", "JavaScript"], "postedDate": "2023-10-04T10:00:00Z" },
+    { "id": 5, "title": "React Developer", "companyId": 2, "location": "Remote", "jobType": "Remote", "salary": 130000, "experienceLevel": "Mid", "skills": ["React", "Redux"], "postedDate": "2023-10-05T10:00:00Z" },
+    { "id": 6, "title": "DevOps Engineer", "companyId": 4, "location": "Seattle, WA", "jobType": "Onsite", "salary": 145000, "experienceLevel": "Senior", "skills": ["Docker", "AWS"], "postedDate": "2023-10-06T10:00:00Z" },
+    { "id": 7, "title": "Junior Web Developer", "companyId": 3, "location": "Remote", "jobType": "Remote", "salary": 80000, "experienceLevel": "Junior", "skills": ["HTML", "CSS"], "postedDate": "2023-10-07T10:00:00Z" },
+    { "id": 8, "title": "TypeScript Developer", "companyId": 1, "location": "Boston, MA", "jobType": "Hybrid", "salary": 125000, "experienceLevel": "Mid", "skills": ["TypeScript", "React"], "postedDate": "2023-10-08T10:00:00Z" },
+    { "id": 9, "title": "Software Engineer", "companyId": 5, "location": "Remote", "jobType": "Remote", "salary": 110000, "experienceLevel": "Mid", "skills": ["Java", "Spring"], "postedDate": "2023-10-09T10:00:00Z" },
+    { "id": 10, "title": "Frontend Engineer", "companyId": 2, "location": "Chicago, IL", "jobType": "Onsite", "salary": 115000, "experienceLevel": "Mid", "skills": ["React", "CSS"], "postedDate": "2023-10-10T10:00:00Z" },
+    { "id": 11, "title": "Mobile App Developer", "companyId": 4, "location": "Remote", "jobType": "Remote", "salary": 135000, "experienceLevel": "Senior", "skills": ["React Native", "JavaScript"], "postedDate": "2023-10-11T10:00:00Z" },
+    { "id": 12, "title": "QA Engineer", "companyId": 5, "location": "Denver, CO", "jobType": "Hybrid", "salary": 90000, "experienceLevel": "Junior", "skills": ["Testing", "Selenium"], "postedDate": "2023-10-12T10:00:00Z" },
+    { "id": 13, "title": "Cloud Engineer", "companyId": 4, "location": "Remote", "jobType": "Remote", "salary": 155000, "experienceLevel": "Senior", "skills": ["AWS", "Docker"], "postedDate": "2023-10-13T10:00:00Z" },
+    { "id": 14, "title": "Data Engineer", "companyId": 6, "location": "New York, NY", "jobType": "Onsite", "salary": 145000, "experienceLevel": "Senior", "skills": ["Python", "SQL"], "postedDate": "2023-10-14T10:00:00Z" },
+    { "id": 15, "title": "Junior React Developer", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 85000, "experienceLevel": "Junior", "skills": ["React", "JavaScript"], "postedDate": "2023-10-15T10:00:00Z" },
+    { "id": 16, "title": "Product Engineer", "companyId": 6, "location": "Hybrid", "jobType": "Hybrid", "salary": 105000, "experienceLevel": "Mid", "skills": ["Product", "UI"], "postedDate": "2023-10-16T10:00:00Z" },
+    { "id": 17, "title": "Senior Frontend Developer", "companyId": 2, "location": "Remote", "jobType": "Remote", "salary": 160000, "experienceLevel": "Senior", "skills": ["React", "TypeScript"], "postedDate": "2023-10-17T10:00:00Z" },
+    { "id": 18, "title": "Intern Web Developer", "companyId": 3, "location": "Onsite", "jobType": "Onsite", "salary": 60000, "experienceLevel": "Internship", "skills": ["HTML", "CSS"], "postedDate": "2023-10-18T10:00:00Z" },
+    { "id": 19, "title": "Node.js Developer", "companyId": 2, "location": "Remote", "jobType": "Remote", "salary": 140000, "experienceLevel": "Mid", "skills": ["Node.js", "Express"], "postedDate": "2023-10-19T10:00:00Z" },
+    { "id": 20, "title": "UI/UX Designer", "companyId": 7, "location": "Hybrid", "jobType": "Hybrid", "salary": 95000, "experienceLevel": "Mid", "skills": ["Figma", "Design"], "postedDate": "2023-10-20T10:00:00Z" },
+    { "id": 21, "title": "React + TypeScript Engineer", "companyId": 2, "location": "Remote", "jobType": "Remote", "salary": 145000, "experienceLevel": "Senior", "skills": ["React", "TypeScript"], "postedDate": "2023-10-21T10:00:00Z" }
+  ],
+  "companies": [
+    { "id": 1, "name": "Tech Solutions Inc.", "size": "1000+", "description": "A leading provider of innovative tech solutions." },
+    { "id": 2, "name": "CodeWorks", "size": "500+", "description": "Software development company." },
+    { "id": 3, "name": "Webify", "size": "200+", "description": "Web design and development agency." },
+    { "id": 4, "name": "CloudNine", "size": "800+", "description": "Cloud infrastructure experts." },
+    { "id": 5, "name": "DataCore", "size": "300+", "description": "Data-driven solutions provider." },
+    { "id": 6, "name": "BuildIt", "size": "150+", "description": "Product engineering company." },
+    { "id": 7, "name": "DesignPro", "size": "100+", "description": "UI/UX design studio." }
+  ]
+}
